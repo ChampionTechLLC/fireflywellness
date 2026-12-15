@@ -402,7 +402,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Insurance Accepted for ADHD Evaluation",
         paragraph:
-          "We accept Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest, and UnitedHealthcare for ADHD evaluation and follow-up care.",
+          "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare for ADHD evaluation and follow-up care.",
         cashPay: "We also accept cash pay and out-of-network insurances.",
         feesLink: "View insurance details and self-pay rates",
       },
@@ -464,7 +464,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Insurance Accepted",
             paragraph:
-              "We work with Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest, and UnitedHealthcare.",
+              "We work with Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare.",
           },
           {
             title: "Care in English and Spanish",
@@ -502,7 +502,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "Do you take my insurance for ADHD testing?",
             answer:
-              "We accept Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest, and UnitedHealthcare for ADHD evaluation and follow-up care. We also accept cash pay and out-of-network insurances.",
+              "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare for ADHD evaluation and follow-up care. We also accept cash pay and out-of-network insurances.",
           },
           {
             question: "How soon can I be seen?",
@@ -624,7 +624,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Insurance Accepted for Anxiety Treatment",
         paragraph:
-          "We accept Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest, and UnitedHealthcare for psychiatric evaluation, medication management, and therapy.",
+          "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare for psychiatric evaluation, medication management, and therapy.",
         cashPay: "We also accept cash pay and out-of-network insurances.",
         feesLink: "View insurance details and self-pay rates",
       },
@@ -686,7 +686,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Insurance Accepted",
             paragraph:
-              "We work with Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest, and UnitedHealthcare.",
+              "We work with Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare.",
           },
           {
             title: "Adolescents Through Adults, in English and Spanish",
@@ -815,7 +815,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "Do you take my insurance?",
             answer:
-              "We accept Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest, and UnitedHealthcare. We also accept cash pay and out-of-network insurances.",
+              "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare. We also accept cash pay and out-of-network insurances.",
           },
           {
             question: "How soon can I be seen?",
@@ -863,7 +863,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Insurance Accepted for Depression Treatment",
         paragraph:
-          "We accept Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest, and UnitedHealthcare for psychiatric evaluation, medication management, and therapy.",
+          "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare for psychiatric evaluation, medication management, and therapy.",
         cashPay: "We also accept cash pay and out-of-network insurances.",
         feesLink: "View insurance details and self-pay rates",
       },
@@ -925,7 +925,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Insurance Accepted",
             paragraph:
-              "We work with Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest, and UnitedHealthcare.",
+              "We work with Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare.",
           },
           {
             title: "Care for Teens and Adults, in English and Spanish",
@@ -1050,7 +1050,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "Do you take my insurance?",
             answer:
-              "We accept Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest, and UnitedHealthcare. We also accept cash pay and out-of-network insurances.",
+              "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare. We also accept cash pay and out-of-network insurances.",
           },
           {
             question: "How soon can I be seen?",
@@ -1283,7 +1283,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Seguros Aceptados para la Evaluación de TDAH",
         paragraph:
-          "Aceptamos Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest y UnitedHealthcare para la evaluación de TDAH y el cuidado de seguimiento.",
+          "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare para la evaluación de TDAH y el cuidado de seguimiento.",
         cashPay: "También aceptamos pago privado y seguros fuera de la red.",
         feesLink: "Ver detalles de seguros y tarifas de pago privado",
       },
@@ -1345,7 +1345,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Aceptamos Seguros",
             paragraph:
-              "Trabajamos con Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest y UnitedHealthcare.",
+              "Trabajamos con Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare.",
           },
           {
             title: "Cuidado en Inglés y Español",
@@ -1383,7 +1383,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "¿Aceptan mi seguro para las pruebas de TDAH?",
             answer:
-              "Aceptamos Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest y UnitedHealthcare para la evaluación de TDAH y el cuidado de seguimiento. También aceptamos pago privado y seguros fuera de la red.",
+              "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare para la evaluación de TDAH y el cuidado de seguimiento. También aceptamos pago privado y seguros fuera de la red.",
           },
           {
             question: "¿Qué tan pronto me pueden atender?",
@@ -1509,7 +1509,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Seguros Aceptados para el Tratamiento de la Ansiedad",
         paragraph:
-          "Aceptamos Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest y UnitedHealthcare para la evaluación psiquiátrica, el manejo de medicamentos y la terapia.",
+          "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare para la evaluación psiquiátrica, el manejo de medicamentos y la terapia.",
         cashPay: "También aceptamos pago privado y seguros fuera de la red.",
         feesLink: "Ver detalles de seguros y tarifas de pago privado",
       },
@@ -1571,7 +1571,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Aceptamos Seguros",
             paragraph:
-              "Trabajamos con Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest y UnitedHealthcare.",
+              "Trabajamos con Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare.",
           },
           {
             title: "Adolescentes y Adultos, en Inglés y Español",
@@ -1702,7 +1702,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "¿Aceptan mi seguro?",
             answer:
-              "Aceptamos Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest y UnitedHealthcare. También aceptamos pago privado y seguros fuera de la red.",
+              "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare. También aceptamos pago privado y seguros fuera de la red.",
           },
           {
             question: "¿Qué tan pronto me pueden atender?",
@@ -1750,7 +1750,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Seguros Aceptados para el Tratamiento de la Depresión",
         paragraph:
-          "Aceptamos Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest y UnitedHealthcare para la evaluación psiquiátrica, el manejo de medicamentos y la terapia.",
+          "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare para la evaluación psiquiátrica, el manejo de medicamentos y la terapia.",
         cashPay: "También aceptamos pago privado y seguros fuera de la red.",
         feesLink: "Ver detalles de seguros y tarifas de pago privado",
       },
@@ -1812,7 +1812,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Aceptamos Seguros",
             paragraph:
-              "Trabajamos con Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest y UnitedHealthcare.",
+              "Trabajamos con Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare.",
           },
           {
             title: "Cuidado para Adolescentes y Adultos, en Inglés y Español",
@@ -1939,7 +1939,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "¿Aceptan mi seguro?",
             answer:
-              "Aceptamos Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, TriWest y UnitedHealthcare. También aceptamos pago privado y seguros fuera de la red.",
+              "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare. También aceptamos pago privado y seguros fuera de la red.",
           },
           {
             question: "¿Qué tan pronto me pueden atender?",
