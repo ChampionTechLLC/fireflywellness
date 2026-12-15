@@ -211,7 +211,6 @@ export const siteContent: Record<Locale, SiteContent> = {
             ],
             aboutMeBullets: [
               "My fifteen minutes of fame was when I was featured in a local newspaper after my friend and I completed 100 hours of volunteer work at a local hospital when we were 13 years old.",
-              "Dobby from Harry Potter is my absolute favorite magical creature. Second would be werecats, which do not get as much love as their werewolf counterparts.",
               "If my personality was a dog I'd be a chihuahua: feisty, always cold, buckets of energy and likely wearing a sweater.",
               "Being outside is one of my favorite places to be as long as the weather is cooperative.",
               "My snack of choice tends to be popcorn covered in Tapatio or Valentina hot sauce and Tajin. I will also never turn away chips and salsa.",
@@ -385,7 +384,6 @@ export const siteContent: Record<Locale, SiteContent> = {
             ],
             aboutMeBullets: [
               "Mis quince minutos de fama fueron cuando aparecí en un periódico local después de que una amiga y yo completamos 100 horas de voluntariado en un hospital local cuando teníamos 13 años.",
-              "Dobby de Harry Potter es mi criatura mágica favorita. En segundo lugar estarían los gatos lobo, que no reciben tanto cariño como sus contrapartes hombres lobo.",
               "Si mi personalidad fuera un perro, sería un chihuahua: con carácter, siempre con frío, lleno de energía y probablemente usando un suéter.",
               "Estar afuera es uno de mis lugares favoritos, siempre que el clima coopere.",
               "Mi snack favorito suele ser popcorn con salsa Tapatío o Valentina y Tajín. También nunca rechazo chips con salsa.",

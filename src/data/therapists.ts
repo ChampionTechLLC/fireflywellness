@@ -20,7 +20,7 @@ export const therapists: Therapist[] = [
     credentials: "PMHNP-BC, LCPC",
     email: "Jeannette@FireflyCounseling.net",
     phone: "779.379.2311",
-    imageUrl: "/photos/jeannette-sziler.jpeg",
+    imageUrl: "/photos/jeannette-sziler.png",
     scheduleUrl: "https://practice.mbpractice.com/OnlineBooking/DoctorBooking?doctorGuid=b7152bef-e82f-4618-bb85-cdfb3f6860b8&divisionId=434",
   },
   {
