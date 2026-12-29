@@ -244,6 +244,21 @@ export const siteContent: Record<Locale, SiteContent> = {
               "Cheetos and naturally, anything sweet, are my favorite snacks",
             ],
           },
+          "4": {
+            subtitle: "Staff Therapist",
+            aboutMe: [
+              "My name is Simi Mathew and I am a Licensed Professional Counselor. I have been in the mental health field for over three years. I am a daughter of Indian immigrants and try to incorporate my clients' identities in our work together.",
+              "I approach each client with a person-centered perspective to find what works best for each individual and have found that I work best with couples, as well as teens through adults. I try to incorporate the mind-body connection with my clients and utilize the approaches of Gottman Therapy, Dialectical Behavioral Therapy (DBT), and Internal Family Systems (IFS).",
+              "Something unique about me – I have an accounting/finance background and have worked in Corporate America for over 10 years. I believe this experience and my passion for mental health allows me to offer a different approach to the science and art of therapy, and empathize with my clients' experiences navigating life's different stressors.",
+            ],
+            aboutMeBullets: [
+              "My fifteen minutes of fame was being an extra on an episode of the show Empire after college.",
+              "Some of my favorite snacks include Flamin' Hot Cheetos or any chips and dip. I also love donuts and froyo for a sweet snack.",
+              "I have two big dogs: a lab/pitbull mix and a german shepherd.",
+              "I enjoy being active, meditation, yoga, and boxing. I also grew up dancing and am trying to get back into it!",
+              "I like to binge watch dramas, reality tv, and documentaries in my free time.",
+            ],
+          },
         },
       },
       insurance: {
@@ -415,6 +430,21 @@ export const siteContent: Record<Locale, SiteContent> = {
               "Mi cafetería favorita es 318 Coffee House en Geneva.",
               "Me encantan las plantas, especialmente la lavanda.",
               "Cheetos y, naturalmente, cualquier cosa dulce son mis snacks favoritos.",
+            ],
+          },
+          "4": {
+            subtitle: "Terapeuta del equipo",
+            aboutMe: [
+              "Mi nombre es Simi Mathew y soy consejera profesional licenciada. He trabajado en el campo de la salud mental por más de tres años. Soy hija de inmigrantes de la India y procuro incorporar las identidades de mis clientes en nuestro trabajo juntos.",
+              "Trabajo con cada cliente desde una perspectiva centrada en la persona para encontrar lo que mejor funciona para cada individuo, y he descubierto que trabajo mejor con parejas, así como con adolescentes y adultos. Procuro incorporar la conexión mente-cuerpo con mis clientes y utilizo los enfoques de la Terapia Gottman, la Terapia Dialéctico-Conductual (DBT) y los Sistemas de Familia Interna (IFS).",
+              "Algo único sobre mí: tengo formación en contabilidad y finanzas y trabajé en el mundo corporativo estadounidense por más de 10 años. Creo que esta experiencia y mi pasión por la salud mental me permiten ofrecer un enfoque diferente a la ciencia y el arte de la terapia, y empatizar con las experiencias de mis clientes al enfrentar los distintos factores de estrés de la vida.",
+            ],
+            aboutMeBullets: [
+              "Mis quince minutos de fama fueron participar como extra en un episodio de la serie Empire después de la universidad.",
+              "Algunos de mis snacks favoritos son los Flamin' Hot Cheetos o cualquier tipo de chips con dip. También me encantan las donas y el yogur helado como snack dulce.",
+              "Tengo dos perros grandes: una mezcla de labrador y pitbull, y un pastor alemán.",
+              "Disfruto mantenerme activa, la meditación, el yoga y el boxeo. También crecí bailando y estoy intentando retomarlo.",
+              "En mi tiempo libre me gusta ver maratones de dramas, reality shows y documentales.",
             ],
           },
         },
