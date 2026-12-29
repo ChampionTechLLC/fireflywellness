@@ -165,12 +165,14 @@ export function HomePageContent() {
           >
             {home.whyFirefly.cliniciansLink}
           </NextLink>
+          {/* Uncomment when hiring again (see also CareersPageContent):
           <Text variant="text">
             {home.hiringTeaser.text}{" "}
             <NextLink href={home.hiringTeaser.href} className={link.root}>
               {home.hiringTeaser.linkLabel}
             </NextLink>
           </Text>
+          */}
         </div>
       </Section>
 

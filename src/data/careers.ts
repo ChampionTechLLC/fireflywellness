@@ -43,6 +43,16 @@ export type CareersListing = {
   };
 };
 
+/** Shown on the careers page while there are no open positions. */
+export const notHiringNotice = {
+  pageTitle: "Careers",
+  message:
+    "We are not currently hiring. Thank you for your interest in Firefly Wellness—please check back for future openings.",
+  metaDescription:
+    "Firefly Wellness in Hinsdale, IL is not currently hiring. Please check back for future openings.",
+};
+
+/** Currently hidden. See CareersPageContent to show it again. */
 export const lcpcListing: CareersListing = {
   pageTitle: "Join Our Team",
   pageSubtitle:
