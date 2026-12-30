@@ -63,13 +63,13 @@ export const nav = {
     "text-xl font-extralight uppercase tracking-[0.2em] text-heading no-underline",
   inner:
     "mx-auto flex h-14 max-w-[72rem] items-center justify-between px-6 md:px-8",
-  links: "hidden md:flex md:items-center md:gap-6",
+  links: "hidden min-[1100px]:flex min-[1100px]:items-center min-[1100px]:gap-6",
   link:
     "uppercase text-body hover:text-heading font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-heading focus:ring-offset-2 rounded no-underline",
   hamburger:
-    "flex h-10 w-10 items-center justify-center rounded-lg text-body hover:bg-body/10 hover:text-heading focus:outline-none focus:ring-2 focus:ring-heading focus:ring-offset-2 md:hidden",
+    "flex h-10 w-10 items-center justify-center rounded-lg text-body hover:bg-body/10 hover:text-heading focus:outline-none focus:ring-2 focus:ring-heading focus:ring-offset-2 min-[1100px]:hidden",
   mobileMenu:
-    "absolute left-0 right-0 top-full border-b border-body/20 bg-background shadow-md md:hidden",
+    "absolute left-0 right-0 top-full border-b border-body/20 bg-background shadow-md min-[1100px]:hidden",
   mobileMenuInner: "flex flex-col px-6 py-4 gap-1",
   mobileLink:
     "block rounded-lg px-4 py-3 uppercase text-body hover:bg-body/10 hover:text-heading font-medium no-underline",
@@ -81,6 +81,20 @@ export const nav = {
     "absolute right-0 top-full mt-3 flex min-w-[12rem] flex-col rounded-lg border border-body/20 bg-background py-2 shadow-md",
   dropdownLink:
     "block px-4 py-2 uppercase text-body hover:bg-body/10 hover:text-heading font-medium no-underline focus:outline-none focus:bg-body/10",
+} as const;
+
+export const footer = {
+  root: "w-full border-t border-body/20 bg-background",
+  inner:
+    "mx-auto flex max-w-[72rem] flex-col gap-6 px-6 py-10 text-sm leading-relaxed text-body md:px-8",
+  columns: "flex flex-col gap-6 md:flex-row md:items-start md:justify-between",
+  address: "flex flex-col items-start gap-1 not-italic",
+  brand: "font-semibold text-heading",
+  links: "flex flex-wrap gap-x-6 gap-y-2 md:max-w-xl md:justify-end",
+} as const;
+
+export const skipLink = {
+  root: "sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-background focus:px-4 focus:py-2 focus:text-heading focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-heading",
 } as const;
 
 export const languageSwitch = {

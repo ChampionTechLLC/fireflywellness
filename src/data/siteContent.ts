@@ -6,6 +6,8 @@ export type TherapistContent = {
   subtitle?: string;
   aboutMe: string[];
   aboutMeBullets?: string[];
+  /** Shown when a clinician takes different plans than the practice-wide list. */
+  insurance?: string;
 };
 
 export type SiteContent = {
@@ -27,6 +29,14 @@ export type SiteContent = {
     openMenu: string;
     closeMenu: string;
     mainLabel: string;
+    skipToContent: string;
+  };
+  footer: {
+    navLabel: string;
+    goodFaith: string;
+    crisis: string;
+    crisisLink: string;
+    rights: string;
   };
   home: {
     meta: {
@@ -68,6 +78,7 @@ export type SiteContent = {
     clinicians: {
       title: string;
       aboutTitle: string;
+      insuranceLabel: string;
       seeMore: string;
       seeLess: string;
       scheduleWith: (firstName: string) => string;
@@ -112,6 +123,15 @@ export const siteContent: Record<Locale, SiteContent> = {
       openMenu: "Open menu",
       closeMenu: "Close menu",
       mainLabel: "Main",
+      skipToContent: "Skip to main content",
+    },
+    footer: {
+      navLabel: "Footer",
+      goodFaith: "Good Faith Estimate",
+      crisis:
+        "Firefly Wellness is not an emergency or crisis service. If you or someone you love is in immediate danger, call 911. For 24/7 support,",
+      crisisLink: "call or text 988",
+      rights: "All rights reserved.",
     },
     home: {
       meta: {
@@ -165,7 +185,7 @@ export const siteContent: Record<Locale, SiteContent> = {
           {
             title: "Therapy",
             blurb:
-              "Individual counseling for adolescents, young adults, and adults—focused on insight, coping skills, and lasting change.",
+              "Individual and couples counseling for adolescents, young adults, and adults—focused on insight, coping skills, and lasting change.",
             href: "/therapy",
             learnMore: "Learn more about therapy",
           },
@@ -198,12 +218,13 @@ export const siteContent: Record<Locale, SiteContent> = {
       clinicians: {
         title: "Meet Your Clinicians",
         aboutTitle: "About me",
+        insuranceLabel: "Insurance accepted",
         seeMore: "See more",
         seeLess: "See less",
         scheduleWith: (firstName) => `Schedule with ${firstName}`,
         profiles: {
           "1": {
-            subtitle: "Founder, Bilingual Therapist",
+            subtitle: "Founder, Bilingual Provider",
             aboutMe: [
               "My name is Jeannette Sziler. I am a Psychiatric Mental Health Nurse Practitioner, Licensed Clinical Professional Counselor and founder of Firefly Wellness. I have been in the mental healthcare field in some capacity or another for almost 2 decades. I am a bilingual, bicultural and biracial Mexican American.",
               "Throughout the years, I have worked with a variety of clients, allowing me to recognize I work best with those aged 11 through their 30s. Refining my skill set has led me to truly enjoy using expressive art therapies as well as Cognitive Behavioral Therapy (CBT) and Acceptance and Commitment Therapy (ACT).",
@@ -245,6 +266,8 @@ export const siteContent: Record<Locale, SiteContent> = {
             ],
           },
           "4": {
+            insurance:
+              "Blue Cross Blue Shield (including Blue Choice), Aetna, and UFCW Local 1546",
             subtitle: "Staff Therapist",
             aboutMe: [
               "My name is Simi Mathew and I am a Licensed Professional Counselor. I have been in the mental health field for over three years. I am a daughter of Indian immigrants and try to incorporate my clients' identities in our work together.",
@@ -263,7 +286,7 @@ export const siteContent: Record<Locale, SiteContent> = {
       },
       insurance: {
         title: "Insurance We Accept",
-        cashPay: "We also accept cash pay and out-of-network insurances.",
+        cashPay: "We also accept cash pay and out-of-network insurances. Accepted plans vary by clinician.",
         feesLink: "View insurance details and self-pay rates",
       },
       contact: {
@@ -299,6 +322,15 @@ export const siteContent: Record<Locale, SiteContent> = {
       openMenu: "Abrir menú",
       closeMenu: "Cerrar menú",
       mainLabel: "Principal",
+      skipToContent: "Saltar al contenido principal",
+    },
+    footer: {
+      navLabel: "Pie de página",
+      goodFaith: "Presupuesto de buena fe",
+      crisis:
+        "Firefly Wellness no es un servicio de emergencia o crisis. Si usted o alguien que quiere está en peligro inmediato, llame al 911. Para apoyo las 24 horas,",
+      crisisLink: "llame o envíe un mensaje de texto al 988",
+      rights: "Todos los derechos reservados.",
     },
     home: {
       meta: {
@@ -353,7 +385,7 @@ export const siteContent: Record<Locale, SiteContent> = {
           {
             title: "Terapia",
             blurb:
-              "Consejería individual para adolescentes, adultos jóvenes y adultos—con enfoque en comprensión, habilidades de afrontamiento y cambio duradero.",
+              "Consejería individual y de pareja para adolescentes, adultos jóvenes y adultos—con enfoque en comprensión, habilidades de afrontamiento y cambio duradero.",
             href: "/therapy",
             learnMore: "Conozca más sobre terapia",
           },
@@ -386,12 +418,13 @@ export const siteContent: Record<Locale, SiteContent> = {
       clinicians: {
         title: "Conozca a Sus Clínicos",
         aboutTitle: "Sobre mí",
+        insuranceLabel: "Seguros aceptados",
         seeMore: "Ver más",
         seeLess: "Ver menos",
         scheduleWith: (firstName) => `Programar con ${firstName}`,
         profiles: {
           "1": {
-            subtitle: "Fundadora, terapeuta bilingüe",
+            subtitle: "Fundadora, profesional de salud mental bilingüe",
             aboutMe: [
               "Mi nombre es Jeannette Sziler. Soy enfermera practicante de salud mental psiquiátrica, consejera profesional clínica licenciada y fundadora de Firefly Wellness. He trabajado en el campo de la salud mental de una forma u otra durante casi 2 décadas. Soy mexicoamericana bilingüe, bicultural y birracial.",
               "A lo largo de los años, he trabajado con una variedad de clientes, lo que me ha permitido reconocer que trabajo mejor con personas de 11 años hasta sus 30s. Al refinar mis habilidades, he llegado a disfrutar mucho el uso de terapias de arte expresivo, así como la Terapia Cognitivo-Conductual (CBT) y la Terapia de Aceptación y Compromiso (ACT).",
@@ -411,7 +444,7 @@ export const siteContent: Record<Locale, SiteContent> = {
               "Este medio es extremadamente beneficioso al trabajar con la población con la que trabajo mejor: adultos jóvenes de 18 a 25 años y personas con autismo. También trabajo bien con la población de mayor edad, 65 años o más. A lo largo de los años, mientras he refinado mis habilidades y aprendido con mis clientes, ha sido y sigue siendo un regalo verlos aceptar el cambio.",
             ],
             aboutMeBullets: [
-              "Mis quince minutos de fama fueron romper el record de lanzamiento de disco de mi escuela secundaria.",
+              "Mis quince minutos de fama fueron romper el récord de lanzamiento de disco de mi escuela secundaria.",
               "Algunos de mis snacks favoritos tienen esa bondad salada y crujiente. También me encanta la crema de cacahuate y el chocolate oscuro.",
               "Las criaturas de fuego suelen ser mis criaturas mitológicas favoritas; el fénix y los dragones.",
               "Disfruto el yoga aéreo y caminar por senderos locales cuando siento la necesidad de moverme.",
@@ -433,6 +466,8 @@ export const siteContent: Record<Locale, SiteContent> = {
             ],
           },
           "4": {
+            insurance:
+              "Blue Cross Blue Shield (incluido Blue Choice), Aetna y UFCW Local 1546",
             subtitle: "Terapeuta del equipo",
             aboutMe: [
               "Mi nombre es Simi Mathew y soy consejera profesional licenciada. He trabajado en el campo de la salud mental por más de tres años. Soy hija de inmigrantes de la India y procuro incorporar las identidades de mis clientes en nuestro trabajo juntos.",
@@ -452,7 +487,7 @@ export const siteContent: Record<Locale, SiteContent> = {
       insurance: {
         title: "Seguros Que Aceptamos",
         cashPay:
-          "También aceptamos pago privado y seguros fuera de la red.",
+          "También aceptamos pago privado y seguros fuera de la red. Los planes aceptados varían según el clínico.",
         feesLink: "Ver detalles de seguros y tarifas de pago privado",
       },
       contact: {

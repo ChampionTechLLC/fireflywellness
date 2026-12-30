@@ -97,6 +97,8 @@ export function HomePageContent() {
       <Image
         src={HERO_LOGO_URL}
         alt={home.heroLogoAlt}
+        width={1101}
+        height={746}
         className="p-[1.65rem] max-w-[80%] md:max-w-[48%] [&_img]:max-w-full"
       />
       <Section variant="green">
@@ -236,11 +238,22 @@ export function HomePageContent() {
                 key={therapist.id}
                 className="flex w-full min-w-0 basis-full flex-col items-center gap-2 md:basis-auto md:w-auto md:items-start"
               >
-                <Text variant="h4">
+                <Text variant="h4" as="h3">
                   {therapist.name}, {therapist.credentials}
                 </Text>
-                <Text variant="text">{therapist.email}</Text>
-                <Text variant="text">{therapist.phone}</Text>
+                <Text variant="text">
+                  <a href={`mailto:${therapist.email}`} className={link.root}>
+                    {therapist.email}
+                  </a>
+                </Text>
+                <Text variant="text">
+                  <a
+                    href={`tel:${therapist.phone.replace(/\./g, "")}`}
+                    className={link.root}
+                  >
+                    {therapist.phone}
+                  </a>
+                </Text>
                 <Button
                   href={therapist.scheduleUrl ?? "#"}
                   variant="primary"
@@ -260,7 +273,7 @@ export function HomePageContent() {
               className="flex w-full scroll-mt-24 flex-col items-center gap-6 text-center"
             >
               <div className="flex w-full flex-col items-center gap-2">
-                <Text variant="h4">{home.contact.address}</Text>
+                <Text variant="h4" as="h3">{home.contact.address}</Text>
                 {locationData.map((address, i) => (
                   <address key={i} className="not-italic">
                     <Text variant="text" className="text-center">
@@ -290,7 +303,7 @@ export function HomePageContent() {
                 ))}
               </div>
               <div className="flex w-full max-w-md flex-col items-center gap-2">
-                <Text variant="h4">{home.contact.hoursLabel}</Text>
+                <Text variant="h4" as="h3">{home.contact.hoursLabel}</Text>
                 <Text variant="text" className="text-center">
                   {home.contact.hours}
                 </Text>
@@ -315,7 +328,7 @@ export function HomePageContent() {
             </div>
 
             <div className="flex flex-col items-center gap-6">
-              <Text variant="h4" className="lowercase">
+              <Text variant="h4" as="h3" className="lowercase">
                 {home.contact.follow}
               </Text>
               <div className="flex flex-wrap justify-center gap-3">

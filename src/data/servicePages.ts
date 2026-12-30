@@ -250,7 +250,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
         {
           title: "Therapy",
           blurb:
-            "Individual counseling for adolescents, young adults, and adults—focused on insight, coping skills, and lasting change. Sessions offer a steady place to work through anxiety, depression, trauma, relationships, and life transitions.",
+            "Individual and couples counseling for adolescents, young adults, and adults—focused on insight, coping skills, and lasting change. Sessions offer a steady place to work through anxiety, depression, trauma, relationships, and life transitions.",
           href: "/therapy",
           learnMore: "Learn more about therapy",
         },
@@ -332,7 +332,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           "People navigating anxiety, stress, and emotional overwhelm",
           "Those experiencing depression and low mood",
           "Clients working through trauma, PTSD, or lasting effects of difficult experiences",
-          "People facing relationship, family, or intimacy concerns",
+          "Couples and individuals facing relationship, family, or intimacy concerns",
           "Those managing life transitions, school or workplace challenges, and ADHD-related support",
         ],
       },
@@ -342,7 +342,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           "Life can feel overwhelming. Trauma, chronic stress, relationship strain, or major transitions can leave you anxious, low, or stuck in unhelpful patterns.",
           "You are not alone. According to the National Alliance on Mental Illness (NAMI), 1 in 5 adults experience mental health challenges each year. Struggling does not mean you are failing.",
           "Therapy can help. At Firefly Wellness, we walk alongside you as you reconnect with your strengths and move toward a steadier, more meaningful life.",
-          "Our clinicians draw on approaches such as Cognitive Behavioral Therapy (CBT), Acceptance and Commitment Therapy (ACT), strengths-based work, and expressive arts therapies when they fit your goals and preferences.",
+          "Our clinicians draw on approaches such as Cognitive Behavioral Therapy (CBT), Acceptance and Commitment Therapy (ACT), Dialectical Behavioral Therapy (DBT), Internal Family Systems (IFS), Gottman Therapy for couples, strengths-based work, and expressive arts therapies when they fit your goals and preferences.",
         ],
       },
       expect: {
@@ -402,8 +402,8 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Insurance Accepted for ADHD Evaluation",
         paragraph:
-          "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare for ADHD evaluation and follow-up care.",
-        cashPay: "We also accept cash pay and out-of-network insurances.",
+          "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare for ADHD evaluation and follow-up care.",
+        cashPay: "We also accept cash pay and out-of-network insurances. Accepted plans vary by clinician.",
         feesLink: "View insurance details and self-pay rates",
       },
       carePath: {
@@ -464,7 +464,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Insurance Accepted",
             paragraph:
-              "We work with Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare.",
+              "We work with Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare.",
           },
           {
             title: "Care in English and Spanish",
@@ -502,7 +502,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "Do you take my insurance for ADHD testing?",
             answer:
-              "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare for ADHD evaluation and follow-up care. We also accept cash pay and out-of-network insurances.",
+              "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare for ADHD evaluation and follow-up care. We also accept cash pay and out-of-network insurances. Accepted plans vary by clinician.",
           },
           {
             question: "How soon can I be seen?",
@@ -624,8 +624,8 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Insurance Accepted for Anxiety Treatment",
         paragraph:
-          "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare for psychiatric evaluation, medication management, and therapy.",
-        cashPay: "We also accept cash pay and out-of-network insurances.",
+          "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare for psychiatric evaluation, medication management, and therapy.",
+        cashPay: "We also accept cash pay and out-of-network insurances. Accepted plans vary by clinician.",
         feesLink: "View insurance details and self-pay rates",
       },
       carePath: {
@@ -686,7 +686,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Insurance Accepted",
             paragraph:
-              "We work with Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare.",
+              "We work with Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare.",
           },
           {
             title: "Adolescents Through Adults, in English and Spanish",
@@ -815,7 +815,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "Do you take my insurance?",
             answer:
-              "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare. We also accept cash pay and out-of-network insurances.",
+              "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare. We also accept cash pay and out-of-network insurances. Accepted plans vary by clinician.",
           },
           {
             question: "How soon can I be seen?",
@@ -863,8 +863,8 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Insurance Accepted for Depression Treatment",
         paragraph:
-          "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare for psychiatric evaluation, medication management, and therapy.",
-        cashPay: "We also accept cash pay and out-of-network insurances.",
+          "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare for psychiatric evaluation, medication management, and therapy.",
+        cashPay: "We also accept cash pay and out-of-network insurances. Accepted plans vary by clinician.",
         feesLink: "View insurance details and self-pay rates",
       },
       carePath: {
@@ -925,7 +925,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Insurance Accepted",
             paragraph:
-              "We work with Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare.",
+              "We work with Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare.",
           },
           {
             title: "Care for Teens and Adults, in English and Spanish",
@@ -1050,7 +1050,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "Do you take my insurance?",
             answer:
-              "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare. We also accept cash pay and out-of-network insurances.",
+              "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare. We also accept cash pay and out-of-network insurances. Accepted plans vary by clinician.",
           },
           {
             question: "How soon can I be seen?",
@@ -1091,7 +1091,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
         title: "Cuidado Coordinado en Una Sola Práctica",
         paragraphs: [
           "En Firefly Wellness, adoptamos un enfoque colaborativo del cuidado, reuniendo la experiencia adecuada en un solo lugar. En lugar de coordinar proveedores en distintos consultorios, puede acceder a un apoyo integral dentro de una sola práctica, con clínicos que trabajan juntos para mantener su cuidado conectado con sus necesidades, metas y bienestar general.",
-          "Atendemos a adolescentes y adultos, con cuidado disponible en inglés y español. Ya sea que este dando su primer paso hacia el apoyo o buscando lo que sigue, lo acompañamos donde se encuentre y le brindamos un cuidado reflexivo y personalizado en cada paso del camino.",
+          "Atendemos a adolescentes y adultos, con cuidado disponible en inglés y español. Ya sea que esté dando su primer paso hacia el apoyo o buscando lo que sigue, lo acompañamos donde se encuentre y le brindamos un cuidado reflexivo y personalizado en cada paso del camino.",
         ],
       },
       offeringsTitle: "Servicios Principales",
@@ -1127,7 +1127,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
         {
           title: "Terapia",
           blurb:
-            "Consejería individual para adolescentes, adultos jóvenes y adultos—con enfoque en comprensión, habilidades de afrontamiento y cambio duradero. Las sesiones ofrecen un espacio estable para trabajar la ansiedad, la depresión, el trauma, las relaciones y las transiciones de vida.",
+            "Consejería individual y de pareja para adolescentes, adultos jóvenes y adultos—con enfoque en comprensión, habilidades de afrontamiento y cambio duradero. Las sesiones ofrecen un espacio estable para trabajar la ansiedad, la depresión, el trauma, las relaciones y las transiciones de vida.",
           href: "/therapy",
           learnMore: "Conozca más sobre terapia",
         },
@@ -1193,7 +1193,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       meta: {
         title: "Terapia en Español en Hinsdale, IL | Firefly Wellness",
         description:
-          "Terapia en español en Hinsdale para adolescentes y adultos—ansiedad, depresión, trauma, relaciones y transiciones de vida—con terapeutas bilingües y coordinada con medicación psiquiátrica y pruebas de TDAH cuando es útil.",
+          "Terapia en español en Hinsdale para adolescentes y adultos—ansiedad, depresión, trauma, relaciones y transiciones de vida—con una profesional bilingüe y coordinada con medicación psiquiátrica y pruebas de TDAH cuando es útil.",
       },
       hero: {
         title: "Terapia en Español en Hinsdale",
@@ -1210,21 +1210,21 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           "Personas que atraviesan ansiedad, estrés y agobio emocional",
           "Personas que experimentan depresión y ánimo bajo",
           "Clientes que trabajan el trauma, el TEPT o efectos duraderos de experiencias difíciles",
-          "Personas con inquietudes de relación, familia o intimidad",
+          "Parejas y personas con inquietudes de relación, familia o intimidad",
           "Personas que atraviesan transiciones de vida, desafíos escolares o laborales, y apoyo relacionado con TDAH",
         ],
       },
       what: {
-        title: "Por Que Terapia",
+        title: "Por Qué Terapia",
         paragraphs: [
           "La vida puede sentirse abrumadora. El trauma, el estrés crónico, las dificultades en las relaciones o las transiciones importantes pueden dejarle con ansiedad, ánimo bajo o atrapado en patrones que no ayudan.",
-          "No está solo. Según la National Alliance on Mental Illness (NAMI), 1 de cada 5 adultos experimenta desafíos de salud mental cada año. Tener dificultades no significa que este fallando.",
+          "No está solo. Según la National Alliance on Mental Illness (NAMI), 1 de cada 5 adultos experimenta desafíos de salud mental cada año. Tener dificultades no significa que esté fallando.",
           "La terapia puede ayudar. En Firefly Wellness, caminamos a su lado mientras se reconecta con sus fortalezas y avanza hacia una vida más estable y significativa.",
-          "Nuestros clínicos utilizan enfoques como la Terapia Cognitivo-Conductual (CBT), la Terapia de Aceptación y Compromiso (ACT), trabajo basado en fortalezas y terapias de arte expresivo cuando se ajustan a sus metas y preferencias.",
+          "Nuestros clínicos utilizan enfoques como la Terapia Cognitivo-Conductual (CBT), la Terapia de Aceptación y Compromiso (ACT), la Terapia Dialéctico-Conductual (DBT), los Sistemas de Familia Interna (IFS), la Terapia Gottman para parejas, el trabajo basado en fortalezas y las terapias de arte expresivo cuando se ajustan a sus metas y preferencias.",
         ],
       },
       expect: {
-        title: "Que Puede Esperar",
+        title: "Qué Puede Esperar",
         intro:
           "La terapia en Firefly ofrece un espacio seguro y sin juicio para la reflexión, el crecimiento y el cambio. Las sesiones suelen enfocarse en:",
         steps: [
@@ -1283,8 +1283,8 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Seguros Aceptados para la Evaluación de TDAH",
         paragraph:
-          "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare para la evaluación de TDAH y el cuidado de seguimiento.",
-        cashPay: "También aceptamos pago privado y seguros fuera de la red.",
+          "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare para la evaluación de TDAH y el cuidado de seguimiento.",
+        cashPay: "También aceptamos pago privado y seguros fuera de la red. Los planes aceptados varían según el clínico.",
         feesLink: "Ver detalles de seguros y tarifas de pago privado",
       },
       carePath: {
@@ -1320,7 +1320,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
         ],
       },
       whyFirefly: {
-        title: "Por Que Elegir Firefly para el Cuidado del TDAH",
+        title: "Por Qué Elegir Firefly para el Cuidado del TDAH",
         items: [
           {
             title: "Sin Traslados Entre Consultorios",
@@ -1345,7 +1345,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Aceptamos Seguros",
             paragraph:
-              "Trabajamos con Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare.",
+              "Trabajamos con Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare.",
           },
           {
             title: "Cuidado en Inglés y Español",
@@ -1374,7 +1374,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
         paragraphs: [
           "Su evaluación de TDAH combina una evaluación clínica de su historial y síntomas con pruebas objetivas de atención. Revisará los resultados con su clínico en un lenguaje claro y saldrá con recomendaciones personalizadas—que pueden incluir tratamiento dentro de Firefly.",
           "T.O.V.A. (Test of Variables of Attention) es una prueba sencilla por computadora que usa un dispositivo especial para observar la atención y el control de impulsos. Es una de las herramientas que usamos al evaluar el TDAH y otras inquietudes relacionadas con la atención.",
-          "Los resultados de la prueba nunca son toda la historia por si solos—su clínico los coloca en contexto con su historial, síntomas y metas antes de recomendar los próximos pasos.",
+          "Los resultados de la prueba nunca son toda la historia por sí solos—su clínico los coloca en contexto con su historial, síntomas y metas antes de recomendar los próximos pasos.",
         ],
       },
       faq: {
@@ -1383,7 +1383,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "¿Aceptan mi seguro para las pruebas de TDAH?",
             answer:
-              "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare para la evaluación de TDAH y el cuidado de seguimiento. También aceptamos pago privado y seguros fuera de la red.",
+              "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare para la evaluación de TDAH y el cuidado de seguimiento. También aceptamos pago privado y seguros fuera de la red. Los planes aceptados varían según el clínico.",
           },
           {
             question: "¿Qué tan pronto me pueden atender?",
@@ -1451,7 +1451,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
         ],
       },
       expect: {
-        title: "Que Puede Esperar",
+        title: "Qué Puede Esperar",
         intro:
           "El cuidado con medicamentos en Firefly comienza por comprender sus necesidades y avanza a un ritmo reflexivo—sin prisas. Un recorrido típico se ve así:",
         steps: [
@@ -1485,7 +1485,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
     },
     anxietyTreatment: {
       slug: "anxiety-treatment",
-      condition: "Anxiety",
+      condition: "Ansiedad",
       meta: {
         title:
           "Tratamiento de Ansiedad en Español en Hinsdale | Firefly Wellness",
@@ -1509,8 +1509,8 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Seguros Aceptados para el Tratamiento de la Ansiedad",
         paragraph:
-          "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare para la evaluación psiquiátrica, el manejo de medicamentos y la terapia.",
-        cashPay: "También aceptamos pago privado y seguros fuera de la red.",
+          "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare para la evaluación psiquiátrica, el manejo de medicamentos y la terapia.",
+        cashPay: "También aceptamos pago privado y seguros fuera de la red. Los planes aceptados varían según el clínico.",
         feesLink: "Ver detalles de seguros y tarifas de pago privado",
       },
       carePath: {
@@ -1546,7 +1546,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
         ],
       },
       whyFirefly: {
-        title: "Por Que Elegir Firefly para el Cuidado de la Ansiedad",
+        title: "Por Qué Elegir Firefly para el Cuidado de la Ansiedad",
         items: [
           {
             title: "Medicación y Terapia, Coordinadas",
@@ -1561,7 +1561,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "La Medicación Es una Opción, No una Regla",
             paragraph:
-              "Muchas personas mejoran solo con terapia. Cuando la medicación puede ayudar, le explicamos por que y decidimos juntos.",
+              "Muchas personas mejoran solo con terapia. Cuando la medicación puede ayudar, le explicamos por qué y decidimos juntos.",
           },
           {
             title: "Acceso Rápido",
@@ -1571,7 +1571,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Aceptamos Seguros",
             paragraph:
-              "Trabajamos con Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare.",
+              "Trabajamos con Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare.",
           },
           {
             title: "Adolescentes y Adultos, en Inglés y Español",
@@ -1600,7 +1600,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           id: "types-of-anxiety",
           title: "Ansiedad Generalizada, Pánico y Otras Formas de Ansiedad",
           intro:
-            "La ansiedad no es igual para todos. Parte de su evaluación consiste en comprender que patrones se ajustan a su experiencia, porque eso orienta el tratamiento más eficaz.",
+            "La ansiedad no es igual para todos. Parte de su evaluación consiste en comprender qué patrones se ajustan a su experiencia, porque eso orienta el tratamiento más eficaz.",
           bullets: [
             "Ansiedad generalizada: preocupación persistente y amplia sobre el trabajo, la salud, la familia o asuntos cotidianos que es difícil de controlar",
             "Ataques de pánico: oleadas repentinas de miedo intenso con síntomas como palpitaciones, falta de aire, mareo o sensación de desconexión",
@@ -1639,7 +1639,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
             "Una conversación sobre los hallazgos y los próximos pasos recomendados antes de irse",
           ],
           paragraphs: [
-            "Es útil traer una lista de sus medicamentos actuales y cualquier registro previo de salud mental que tenga. Saldrá con una comprensión clara de lo que recomendamos y por que.",
+            "Es útil traer una lista de sus medicamentos actuales y cualquier registro previo de salud mental que tenga. Saldrá con una comprensión clara de lo que recomendamos y por qué.",
           ],
         },
         {
@@ -1647,14 +1647,14 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           title: "Tratamiento Continuo y Seguimiento",
           paragraphs: [
             "El tratamiento de la ansiedad funciona mejor con un seguimiento constante. Si comienza un medicamento, las visitas de seguimiento suelen ser más frecuentes al principio para que su clínico revise cómo responde, observe efectos secundarios y ajuste la dosis cuando sea necesario.",
-            "A medida que los síntomas mejoran, las visitas suelen espaciarse. Con el tiempo, usted y su clínico decidirán juntos cuánto tiempo continuar el tratamiento y cuando puede tener sentido reducirlo o cambiar de rumbo.",
+            "A medida que los síntomas mejoran, las visitas suelen espaciarse. Con el tiempo, usted y su clínico decidirán juntos cuánto tiempo continuar el tratamiento y cuándo puede tener sentido reducirlo o cambiar de rumbo.",
           ],
         },
         {
           id: "therapy",
           title: "Terapia para la Ansiedad",
           paragraphs: [
-            "La terapia le ayuda a comprender que impulsa su ansiedad y le da habilidades para responder de otra manera. Nuestros clínicos utilizan enfoques como la Terapia Cognitivo-Conductual (CBT) y la Terapia de Aceptación y Compromiso (ACT) para abordar la preocupación, el pánico y la evitación.",
+            "La terapia le ayuda a comprender qué impulsa su ansiedad y le da habilidades para responder de otra manera. Nuestros clínicos utilizan enfoques como la Terapia Cognitivo-Conductual (CBT) y la Terapia de Aceptación y Compromiso (ACT) para abordar la preocupación, el pánico y la evitación.",
             "Algunas personas mejoran solo con terapia; otras se benefician de la terapia combinada con medicación. En Firefly, ambas están disponibles en una sola práctica.",
           ],
           links: [
@@ -1702,7 +1702,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "¿Aceptan mi seguro?",
             answer:
-              "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare. También aceptamos pago privado y seguros fuera de la red.",
+              "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare. También aceptamos pago privado y seguros fuera de la red. Los planes aceptados varían según el clínico.",
           },
           {
             question: "¿Qué tan pronto me pueden atender?",
@@ -1717,7 +1717,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
         ],
       },
       closing: {
-        title: "De el Primer Paso Hacia Sentirse Más Tranquilo",
+        title: "Dé el Primer Paso Hacia Sentirse Más Tranquilo",
         paragraph:
           "La ansiedad es muy tratable. Una sola evaluación puede darle claridad sobre lo que está pasando y un plan práctico para empezar a sentirse mejor.",
         cta: "Programar una evaluación de ansiedad",
@@ -1726,7 +1726,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
     },
     depressionTreatment: {
       slug: "depression-treatment",
-      condition: "Depression",
+      condition: "Depresión",
       meta: {
         title:
           "Tratamiento de Depresión en Español en Hinsdale | Firefly Wellness",
@@ -1750,8 +1750,8 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
       insurance: {
         title: "Seguros Aceptados para el Tratamiento de la Depresión",
         paragraph:
-          "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare para la evaluación psiquiátrica, el manejo de medicamentos y la terapia.",
-        cashPay: "También aceptamos pago privado y seguros fuera de la red.",
+          "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare para la evaluación psiquiátrica, el manejo de medicamentos y la terapia.",
+        cashPay: "También aceptamos pago privado y seguros fuera de la red. Los planes aceptados varían según el clínico.",
         feesLink: "Ver detalles de seguros y tarifas de pago privado",
       },
       carePath: {
@@ -1787,7 +1787,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
         ],
       },
       whyFirefly: {
-        title: "Por Que Elegir Firefly para el Cuidado de la Depresión",
+        title: "Por Qué Elegir Firefly para el Cuidado de la Depresión",
         items: [
           {
             title: "Un Solo Equipo para Medicación y Terapia",
@@ -1812,7 +1812,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             title: "Aceptamos Seguros",
             paragraph:
-              "Trabajamos con Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare.",
+              "Trabajamos con Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare.",
           },
           {
             title: "Cuidado para Adolescentes y Adultos, en Inglés y Español",
@@ -1939,7 +1939,7 @@ const servicePagesContent: Record<Locale, ServicePagesContent> = {
           {
             question: "¿Aceptan mi seguro?",
             answer:
-              "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare. También aceptamos pago privado y seguros fuera de la red.",
+              "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare. También aceptamos pago privado y seguros fuera de la red. Los planes aceptados varían según el clínico.",
           },
           {
             question: "¿Qué tan pronto me pueden atender?",

@@ -11,6 +11,7 @@ type TherapistCardProps = {
   content: TherapistContent;
   labels: {
     aboutTitle: string;
+    insuranceLabel: string;
     seeMore: string;
     seeLess: string;
     scheduleWith: (firstName: string) => string;
@@ -26,7 +27,7 @@ export function TherapistCard({
 }: TherapistCardProps) {
   const { name, credentials, imageUrl, scheduleUrl } =
     therapist;
-  const { subtitle, aboutMe, aboutMeBullets } = content;
+  const { subtitle, aboutMe, aboutMeBullets, insurance } = content;
 
   const summary = aboutMe[0];
   const remaining = aboutMe.slice(1);
@@ -98,6 +99,15 @@ export function TherapistCard({
               </ul>
             )}
           </Expandable>
+        )}
+
+        {insurance && (
+          <Text variant="text">
+            <span className="font-semibold text-heading">
+              {labels.insuranceLabel}:
+            </span>{" "}
+            {insurance}
+          </Text>
         )}
       </div>
     </article>

@@ -5,13 +5,13 @@ import { localizedRoutes } from "@/lib/routes";
 /** English paths; Spanish twins come from the route map. Update a date when content meaningfully changes. */
 const pages = [
   { path: "/", lastModified: "2026-12-29" },
-  { path: "/services", lastModified: "2026-10-10" },
-  { path: "/therapy", lastModified: "2026-10-10" },
-  { path: "/adhd-testing", lastModified: "2026-10-10" },
-  { path: "/medication-management", lastModified: "2026-10-10" },
-  { path: "/anxiety-treatment", lastModified: "2026-10-10" },
-  { path: "/depression-treatment", lastModified: "2026-10-10" },
-  { path: "/insurance-fees", lastModified: "2026-10-10" },
+  { path: "/services", lastModified: "2026-12-29" },
+  { path: "/therapy", lastModified: "2026-12-29" },
+  { path: "/adhd-testing", lastModified: "2026-12-29" },
+  { path: "/medication-management", lastModified: "2026-12-29" },
+  { path: "/anxiety-treatment", lastModified: "2026-12-29" },
+  { path: "/depression-treatment", lastModified: "2026-12-29" },
+  { path: "/insurance-fees", lastModified: "2026-12-29" },
   { path: "/careers", lastModified: "2026-12-29" },
 ] as const;
 

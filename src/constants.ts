@@ -16,3 +16,5 @@ export const CAREERS_APPLY_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLSf8Lmy3pORICwJCYpKbavvkEkK0dgMIfpX4JIOzKvCQppQ0YQ/viewform?usp=preview";
 export const SCHEDULE_URL =
   "https://practice.mbpractice.com/OnlineBooking/Index?subdomainName=firefly-counseling";
+export const CLIENT_PORTAL_URL =
+  "https://practice.mbpractice.com/ClientPortal/ClientLogin";

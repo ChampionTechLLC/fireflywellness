@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import NextLink from "next/link";
 import { useLanguage } from "@/components/LanguageProvider";
-import { SCHEDULE_URL } from "@/constants";
+import { CLIENT_PORTAL_URL, SCHEDULE_URL } from "@/constants";
 import { nav } from "@/styles";
 import { Button, LanguageSwitch } from "@/components/ui";
 
@@ -11,9 +11,6 @@ type NavItem =
   | { label: string; href: string; kind: "hash" }
   | { label: string; href: string; kind: "route" }
   | { label: string; href: string; kind: "external" };
-
-const CLIENT_PORTAL_URL =
-  "https://practice.mbpractice.com/ClientPortal/ClientLogin";
 
 function NavLink({
   item,
@@ -179,7 +176,7 @@ export function Navbar() {
           {content.nav.brand}
         </NextLink>
 
-        <div className="hidden flex-1 items-center md:ml-8 md:flex lg:ml-10">
+        <div className="ml-10 hidden flex-1 items-center min-[1100px]:flex">
           <Button
             href={SCHEDULE_URL}
             variant="primary"

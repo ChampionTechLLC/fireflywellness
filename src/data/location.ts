@@ -27,7 +27,7 @@ export const locationData: Address[] = [
     state: "IL",
     zip: "60521",
     phone: "779.379.2311",
-    fax: "779-220-0850",
+    fax: "779.220.0850",
     mapEmbedUrl: "https://www.google.com/maps?q=15+Spinning+Wheel+Road,Suite+232,Hinsdale,IL+60521&output=embed&z=12",
     latitude: 41.821841,
     longitude: -87.9201146,

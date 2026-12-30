@@ -60,7 +60,7 @@ const feesPageContent: Record<Locale, FeesPageCopy> = {
     meta: {
       title: "Insurance & Self-Pay Rates | Firefly Wellness, Hinsdale",
       description:
-        "Insurance plans accepted at Firefly Wellness in Hinsdale—Ambetter, Cigna, BCBS, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare—plus self-pay rates for psychiatric evaluation, medication management, therapy, and ADHD testing.",
+        "Insurance plans accepted at Firefly Wellness in Hinsdale—Ambetter, Cigna, BCBS, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare—plus self-pay rates for psychiatric evaluation, medication management, therapy, and ADHD testing.",
     },
     hero: {
       title: "Insurance & Fees",
@@ -71,9 +71,9 @@ const feesPageContent: Record<Locale, FeesPageCopy> = {
     insurance: {
       title: "Insurance We Accept",
       paragraph:
-        "Firefly Wellness is in network with Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare for psychiatric evaluation, medication management, therapy, and ADHD evaluation.",
+        "Firefly Wellness is in network with Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare for psychiatric evaluation, medication management, therapy, and ADHD evaluation.",
       verify:
-        "Coverage, copays, and deductibles vary by plan. We are happy to help you check your benefits before your first visit.",
+        "Accepted plans vary by clinician, and coverage, copays, and deductibles vary by plan. We are happy to help you check your benefits before your first visit.",
     },
     selfPay: {
       title: "Self-Pay Rates",
@@ -103,6 +103,11 @@ const feesPageContent: Record<Locale, FeesPageCopy> = {
           service: "Individual Therapy Session",
           details: "53–60-minute ongoing therapy session",
           price: "$160",
+        },
+        {
+          service: "Couples Therapy Session",
+          details: "Ongoing therapy session for couples",
+          price: "$200",
         },
         {
           service: "ADHD Evaluation with T.O.V.A. Testing",
@@ -164,7 +169,7 @@ const feesPageContent: Record<Locale, FeesPageCopy> = {
         {
           question: "Which insurance plans do you accept?",
           answer:
-            "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare, and Wellcare.",
+            "We accept Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare, and Wellcare. Accepted plans vary by clinician.",
         },
         {
           question: "What if my insurance is not listed?",
@@ -199,7 +204,7 @@ const feesPageContent: Record<Locale, FeesPageCopy> = {
     meta: {
       title: "Seguros Aceptados y Tarifas en Hinsdale | Firefly Wellness",
       description:
-        "Seguros aceptados en Firefly Wellness en Hinsdale—Ambetter, Cigna, BCBS, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare—además de tarifas de pago privado para evaluación psiquiátrica, manejo de medicamentos, terapia y pruebas de TDAH.",
+        "Seguros aceptados en Firefly Wellness en Hinsdale—Ambetter, Cigna, BCBS, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare—además de tarifas de pago privado para evaluación psiquiátrica, manejo de medicamentos, terapia y pruebas de TDAH.",
     },
     hero: {
       title: "Seguros y Tarifas",
@@ -210,9 +215,9 @@ const feesPageContent: Record<Locale, FeesPageCopy> = {
     insurance: {
       title: "Seguros Que Aceptamos",
       paragraph:
-        "Firefly Wellness está dentro de la red de Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare para evaluación psiquiátrica, manejo de medicamentos, terapia y evaluación de TDAH.",
+        "Firefly Wellness está dentro de la red de Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare para evaluación psiquiátrica, manejo de medicamentos, terapia y evaluación de TDAH.",
       verify:
-        "La cobertura, los copagos y los deducibles varían según el plan. Con gusto le ayudamos a revisar sus beneficios antes de su primera visita.",
+        "Los planes aceptados varían según el clínico, y la cobertura, los copagos y los deducibles varían según el plan. Con gusto le ayudamos a revisar sus beneficios antes de su primera visita.",
     },
     selfPay: {
       title: "Tarifas de Pago Privado",
@@ -242,6 +247,11 @@ const feesPageContent: Record<Locale, FeesPageCopy> = {
           service: "Sesión de Terapia Individual",
           details: "Sesión de terapia continua de 53 a 60 minutos",
           price: "$160",
+        },
+        {
+          service: "Sesión de Terapia de Pareja",
+          details: "Sesión de terapia continua para parejas",
+          price: "$200",
         },
         {
           service: "Evaluación de TDAH con Prueba T.O.V.A.",
@@ -303,7 +313,7 @@ const feesPageContent: Record<Locale, FeesPageCopy> = {
         {
           question: "¿Qué seguros aceptan?",
           answer:
-            "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UnitedHealthcare y Wellcare.",
+            "Aceptamos Ambetter, Cigna, Blue Cross Blue Shield, Curative, Lyra, Medicare, Meridian, TriWest, UFCW Local 1546, UnitedHealthcare y Wellcare. Los planes aceptados varían según el clínico.",
         },
         {
           question: "¿Qué pasa si mi seguro no aparece en la lista?",

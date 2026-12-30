@@ -19,6 +19,8 @@ export function CareersPageContent() {
           <Image
             src={HERO_LOGO_URL}
             alt="Firefly Wellness logo"
+            width={1101}
+            height={746}
             className="mt-4 max-w-[14rem] [&_img]:max-w-full"
           />
         </div>
